@@ -1,50 +1,37 @@
-# Welcome to your Expo app 👋
+# SoundCircle 🎵🌀
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+![SoundCircle Banner](https://github.com/user-attachments/assets/f7ef6beb-01cc-4cc1-86da-8ffa6fb44b1a)
 
-## Get started
+**SoundCircle** é um aplicativo mobile desenvolvido com **React Native + Expo** que funciona como uma **rede social e fórum para músicos**. Aqui, artistas podem se conectar, trocar ideias, tirar dúvidas, divulgar trabalhos e fortalecer a cena musical colaborativa. 🎸🎤🥁
 
-1. Install dependencies
+---
 
+## Funcionalidades 🎼📱
+
+- **Feed Interativo:** Veja postagens de músicos do Brasil e do mundo.
+- **Fóruns de Discussão:** Participe de tópicos sobre produção musical, instrumentos, composição e mais.
+- **Perfil Personalizado:** Crie e edite seu perfil com fotos, biografia e interesses musicais.
+- **Sistema de Comentários:** Interaja com postagens de outros usuários.
+- **Notificações:** Receba alertas sobre novas respostas, curtidas e seguidores.
+- **Design Mobile-First:** Interface pensada exclusivamente para dispositivos móveis.
+
+---
+
+## Tecnologias Utilizadas ⚙️
+
+- **React Native (Expo SDK)**  
+- **JavaScript / TypeScript**  
+- **Styled Components ou StyleSheet Componentizado**  
+- **React Navigation**  
+- **Context API / Redux (se aplicável)**  
+- **Expo Router (se estiver usando)**
+
+---
+
+## Como Começar com o SoundCircle 🚀
+
+Siga os passos abaixo para rodar o projeto localmente no seu dispositivo ou emulador:
+
+1. **Clone o repositório:**
    ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+   git clone https://github.com/seu-usuario/soundcircle.git
